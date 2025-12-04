@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Game Pertama</title>
+  <style>
+    body {
+      text-align: center;
+      background-color: #000;
+      color: white;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    #gameCanvas {
+      display: block;
+      margin: 20px auto;
+      border: 2px solid white;
+      background-color: black; /* fallback sebelum background image */
+    }
+
+    #playBtn, #restartBtn {
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+    }
+
+    #playBtn {
+      background-color: green;
+      color: white;
+    }
+
+    #restartBtn {
+      background-color: red;
+      color: white;
+    }
+
+    /* Container iklan (nanti bisa diisi AdSense) */
+    #adContainer {
+      width: 320px;
+      height: 50px;
+      background-color: #ccc;
+      margin: 10px auto;
+      line-height: 50px;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Game Pesawat</h1>
+
+  <!-- Tempat iklan -->
+  <div id="adContainer">
+    Iklan muncul di sini
+  </div>
+
+  <!-- Canvas game -->
+  <canvas id="gameCanvas" width="400" height="600"></canvas>
+
+  <!-- Tombol -->
+  <button id="playBtn">PLAY</button>
+  <button id="restartBtn" style="display:none;">RESTART</button>
+
+  <!-- Script game -->
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+button {
+  position: absolute;
+  padding: 15px 25px;
+  font-size: 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  background: white;
+}
+
+#playBtn, #restartBtn {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10; /* pastikan di atas canvas */
+  pointer-events: auto;
+}
+#playBtn { top: 50%; }
+#restartBtn { top: 60%; display: none; }
